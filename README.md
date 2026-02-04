@@ -191,8 +191,8 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 **Diego Bernardes**
 
 - 💼 [DBSolutions Lab](#)
-- 📧 Email: [seu-email@exemplo.com]
-- 🔗 LinkedIn: [seu-linkedin](#)
+- 📧 Email: [diegobernardessv@gmail.com]
+- 🔗 LinkedIn: [https://www.linkedin.com/in/diegobernardessv/]
 
 ---
 
@@ -210,9 +210,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 
 **Software Engineering & SaaS Development by Diego Bernardes**
 
-© 2026 | Built with Resilience and Passion
-
-**Version 1.0.0**
+Built with Resilience and Passion - **Version 1.0.0**
 
 ---
 
